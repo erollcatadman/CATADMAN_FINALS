@@ -1,0 +1,135 @@
+body {
+   font-family: "Inter", sans-serif;
+  background: #ffb6c1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.category-box {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-box {
+  max-width: 400px;
+  background-color: #ffcce0;
+   border-radius: 12px;
+  padding: 20px;
+  width: 450px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  background-color: #ff66b2;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  flex: 1;
+}
+
+.category-input {
+  width: 90%;
+  padding: 10px;
+  margin: 20px 0;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  text-align: left;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 100%;
+  justify-items: center;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+  width: 100px;
+}
+
+.blue {
+  background-color: #cce5ff;
+    height: 50px;
+}
+
+.green {
+  background-color: #ccffcc;
+    height: 50px;
+}
+
+.yellow {
+  background-color: #ffffcc;
+    height: 50px;
+}
+
+.purple {
+  background-color: #e0ccff;
+    height: 50px;
+}
+
+.continue-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  text-align: right;
+  display: block;
+  width: 100%;
+}
+
+
+.tabbar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 200px;
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #111;
+  font-size: 12px;
+  gap: 6px;
+}
+
+.icon-wrap {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ffd8e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tab-item img {
+  width: 18px;
+}
